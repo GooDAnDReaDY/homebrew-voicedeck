@@ -1,7 +1,7 @@
 class Voicedeck < Formula
   desc "Local-first voice-to-text for Windows and Linux"
   homepage "https://voicedeck.dev"
-  version "0.2.10"
+  version "0.2.11"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -15,7 +15,7 @@ class Voicedeck < Formula
 
   on_linux do
     url "https://github.com/GooDAnDReaDY/VoiceDeck/releases/download/v#{version}/VoiceDeck_#{version}_amd64.AppImage"
-    sha256 "9f2a966be78988b36080a2a60df8c731bfdf960b6f94f315b63dd5ed5276c9af"
+    sha256 "b6d95443744b1a50c1c28a742d45101626ea8b51151e52c76820a5be36041bf3"
 
     def install
       bin.install "VoiceDeck_#{version}_amd64.AppImage" => "voicedeck"
